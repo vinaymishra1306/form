@@ -1,0 +1,111 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial;
+}
+
+body {
+    background: #fff;
+}
+
+
+.topbar {
+    display: flex;
+    align-items: center;
+    padding: 15px 40px;
+    border-bottom: 1px solid #ddd;
+}
+
+
+
+
+.options {
+    flex: 2;
+    display: flex;
+    justify-content: center;   
+    gap: 20px;
+    cursor: pointer;
+}
+
+.option {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #999;
+    font-size: 14px;
+}
+
+
+
+.option.active {
+    color: black;
+    font-weight: bold;
+}
+
+.option.active span {
+    border-bottom: 2px solid black;
+}
+
+
+.container {
+    max-width: 700px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+h2 {
+    margin-bottom: 25px;
+}
+
+
+.form {
+    margin-bottom: 30px;
+}
+
+.form h4 {
+    margin-bottom: 10px;
+}
+
+
+.form-manage {
+    display: flex;
+    gap: 20px;
+}
+
+.input-group {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+}
+
+.input-group label {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.input-group input {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+
+.next-btn {
+    display: block;
+    width: 50%;
+    padding: 14px;
+    background: black;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    font-size: 16px;
+    cursor: pointer;
+    margin: auto;
+}
+
+.next-btn:hover {
+    background: #333;
+}
+

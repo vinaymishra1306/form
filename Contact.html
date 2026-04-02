@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Activity Details</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<script src="script.js"></script>
+<body>
+
+<header class="topbar">
+    <div class="logo">Tripadvisor</div>
+
+    <div class="options">
+        <div class="option active">1 <span>Contact Details</span></div>
+        <div class="option">2 <span>Activity Details</span></div>
+        <div class="option">3 <span>Capture Details</span></div>
+    </div>
+</header>
+
+<main class="container">
+
+    <h2>Activity Details</h2>
+
+    <!-- Traveler -->
+    <div class="form">
+        <h4>Lead Traveler</h4>
+
+        <div class="form-manage">
+            <div class="input-group">
+                <label>First Name *</label>
+                <input type="text" placeholder="Alex" id="first_name">
+            </div>
+
+            <div class="input-group">
+                <label>Last Name *</label>
+                <input type="text" placeholder="Smith" id="last_name">
+            </div>
+        </div>
+    </div>
+
+    <!-- Traveler 2 -->
+    <!-- <div class="form">
+        <h4>Traveler 2</h4>
+
+        <div class="form-manage">
+            <div class="input-group">
+                <label>First Name *</label>
+                <input type="text" placeholder="Sam">
+            </div>
+
+            <div class="input-group">
+                <label>Last Name *</label>
+                <input type="text" placeholder="Lee">
+            </div>
+        </div>
+    </div> -->
+
+    <button class="next-btn" onclick="goNext()">Next</button>
+
+<!-- Next Page  -->
+
+    <div  class="capture">
+    <h2>Captured Values</h2>
+
+    <div class="value-box">
+      <p><b>Name:</b> <span id="first-name"></span></p>
+      <p><b>Email:</b> <span id="last-name"></span></p>
+    </div>
+
+    <button>Back</button>
+  </div>
+
+
+</main>
+
+</body>
+
+</html>
